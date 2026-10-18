@@ -2,7 +2,7 @@
 
 # Hi, I'm Omar Mohamed 👋
 
-### Senior Mobile Engineer → AI Systems & LLM Engineering
+### Senior Mobile Engineer || AI Systems & LLM Engineering
 
 I build production software — from mobile applications serving millions of users to AI-powered systems using LLMs, retrieval, and scalable backend infrastructure.
 

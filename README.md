@@ -1,7 +1,7 @@
 <div align="center">
 # Hi, I'm Omar Mohamed 👋
  
-### Senior Mobile Engineer || AI Systems & LLM Engineering
+### AI Engineer | LLM & Agentic Systems (LangGraph, MCP, RAG) | Senior Mobile Engineer, 5+ yrs | M.Sc. ML & Data Science (in progress), Cairo University
  
 I build production software — from mobile applications serving millions of users to AI-powered systems using LLMs, retrieval, and scalable backend infrastructure.
  
